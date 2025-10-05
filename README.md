@@ -1,6 +1,6 @@
 # dewakoding_presensi
 
-A new Flutter project.
+A Flutter attendance application with prayer times feature.
 
 ## Getting Started
 
